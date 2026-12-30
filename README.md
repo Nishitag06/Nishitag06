@@ -17,7 +17,7 @@
 <picture>
   <img src="/assets/developer.gif"
      align="right"
-     width="80"
+     width="345"
      alt="Girl coding"/>
 </picture>
 
