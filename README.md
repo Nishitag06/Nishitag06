@@ -15,17 +15,20 @@
 <img src="/assets/images/horizontal-divider-gradient.gif">
 
 <picture>
-  <img src="assets/images/developer.gif" align="right" width="350" alt="Animated illustration of a girl coding at her desk">
+  <img src="/assets/developer.gif"
+     align="right"
+     width="80"
+     alt="Girl coding"/>
 </picture>
 
 ```js
 "use creativity";
-
+import { Learner } from 'Curiosity';
 new Learner({
     name      : 'Nishita Gupta',
     title     : 'Learning Enthusiast',
     languages : ['Python', 'C++', 'JavaScript'],
-    focus     : ['AI / ML', 'Cybersecurity', 'Tech & Innovation']
+    focus     : ['AI / ML', 'Cybersecurity', 'Full Stack' ,'Tech & Innovation']
 }).introduce();
 ```
 
